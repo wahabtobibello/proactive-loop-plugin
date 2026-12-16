@@ -1,0 +1,16 @@
+{
+  "name": "proactive-loop-plugin",
+  "displayName": "Proactive Loop Engineering",
+  "version": "1.0.0",
+  "description": "Deterministic verification hooks (Stop/PostToolUse/PreInvocation), three-tier PreToolUse guardrails, fix-in-scope initiative rules, and loop-setup skill.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Wahab Bello",
+    "url": "https://github.com/wahabtobibello"
+  },
+  "homepage": "https://github.com/wahabtobibello/proactive-loop-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wahabtobibello/proactive-loop-plugin"
+  }
+}

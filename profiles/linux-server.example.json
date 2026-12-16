@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "profile": "linux-server",
+  "maxStopRetries": 2,
+  "verifyTimeoutSec": 20,
+  "enableSyntaxChecks": true,
+  "enableServerGuards": true
+}

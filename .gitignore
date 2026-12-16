@@ -1,0 +1,7 @@
+profile.local.json
+.state/
+__pycache__/
+*.pyc
+.DS_Store
+._*
+*.tmp
